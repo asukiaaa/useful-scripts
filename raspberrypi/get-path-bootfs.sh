@@ -1,7 +1,7 @@
 #!/bin/sh
 
-PATH_BOOTFS=`ls /media/*/boot -1 | head -1`
-PATH_BOOTFS=`ls /media/*/bootfs -1 | head -1`
+PATH_BOOT=/media/$USER/boot/
+PATH_BOOTFS=/media/$USER/bootfs/
 
 if [ -d $PATH_BOOT ]; then
   echo $PATH_BOOT
